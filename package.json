@@ -1,0 +1,15 @@
+{
+  "name": "my-common-comp",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "app:dev": "cd www && vite",
+    "app:build": "cd www && vite build",
+    "app:lint": "cd www && eslint .",
+    "app:preview": "cd www && vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.5.0"
+}
